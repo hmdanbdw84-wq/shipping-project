@@ -19,5 +19,5 @@
 - JavaScript (قائمة الموبايل، تتبع الشحنات، تأكيد إرسال النموذج)
 
 ## الروابط
-- **رابط الموقع (GitHub Pages):** (أضفه هنا بعد التفعيل)
+- **رابط الموقع (GitHub Pages):** https://hmdanbdw84-wq.github.io/shipping-project/
 - **رابط فيديو الشرح (YouTube):** (أضفه هنا بعد رفع الفيديو كـ Unlisted)
