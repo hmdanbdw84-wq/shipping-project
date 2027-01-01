@@ -20,4 +20,4 @@
 
 ## الروابط
 - **رابط الموقع (GitHub Pages):** https://hmdanbdw84-wq.github.io/shipping-project/
-- **رابط فيديو الشرح (YouTube):** (أضفه هنا بعد رفع الفيديو كـ Unlisted)
+- **رابط فيديو الشرح (YouTube):* https://youtu.be/QyWwsIi_C-Y?si=CAG9dG-s_bvX96Ok
